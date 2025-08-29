@@ -318,7 +318,7 @@
     </message>
     <message>
         <source>Reset</source>
-        <translation>초기화</translation>
+        <translation type="vanished">초기화</translation>
     </message>
     <message>
         <source>Review</source>
@@ -384,28 +384,32 @@
         <source>Reboot &amp; Disengage to Calibration</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Git pull &amp; Reboot?</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>DrawCarrot</name>
     <message>
         <source>MANUAL</source>
-        <translation>수동운전</translation>
+        <translation type="vanished">수동운전</translation>
     </message>
     <message>
         <source>CRUISE</source>
-        <translation>정속주행</translation>
+        <translation type="vanished">정속주행</translation>
     </message>
     <message>
         <source>E2ECRUISE</source>
-        <translation>E2E주행</translation>
+        <translation type="vanished">E2E주행</translation>
     </message>
     <message>
         <source>CRUISE READY</source>
-        <translation>크루즈준비</translation>
+        <translation type="vanished">크루즈준비</translation>
     </message>
     <message>
         <source>SIGN DETECTED</source>
-        <translation>신호감지</translation>
+        <translation type="vanished">신호감지</translation>
     </message>
     <message>
         <source>ECO</source>
@@ -760,17 +764,6 @@ Firehose Mode allows you to maximize your training data uploads to improve openp
     </message>
 </context>
 <context>
-    <name>TurnInfoDrawer</name>
-    <message>
-        <source>ETA</source>
-        <translation>도착</translation>
-    </message>
-    <message>
-        <source>MIN</source>
-        <translation>분</translation>
-    </message>
-</context>
-<context>
     <name>PrimeAdWidget</name>
     <message>
         <source>Upgrade Now</source>
@@ -824,7 +817,7 @@ Firehose Mode allows you to maximize your training data uploads to improve openp
     </message>
     <message>
         <source>openpilot</source>
-        <translation>오픈파일럿</translation>
+        <translation type="vanished">오픈파일럿</translation>
     </message>
     <message numerus="yes">
         <source>%n minute(s) ago</source>
@@ -1391,6 +1384,17 @@ This may take up to a minute.</source>
     <message>
         <source>Record and store microphone audio while driving. The audio will be included in the dashcam video in comma connect.</source>
         <translation>운전 중에 마이크 오디오를 녹음하고 저장하십시오. 오디오는 comma connect의 대시캠 비디오에 포함됩니다.</translation>
+    </message>
+</context>
+<context>
+    <name>TurnInfoDrawer</name>
+    <message>
+        <source>ETA</source>
+        <translation type="vanished">도착</translation>
+    </message>
+    <message>
+        <source>MIN</source>
+        <translation type="vanished">분</translation>
     </message>
 </context>
 <context>
