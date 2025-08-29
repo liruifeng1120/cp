@@ -90,31 +90,31 @@
 <context>
     <name>CarrotPanel</name>
     <message>
-        <source>Start</source>
+        <source>开始</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Cruise</source>
+        <source>巡航</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Speed</source>
+        <source>速度</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Tuning</source>
+        <source>调节</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Disp</source>
+        <source>显示</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Path</source>
+        <source>轨迹</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>SELECT YOUR CAR</source>
+        <source>选择您的车辆</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -345,74 +345,86 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Git Pull &amp; Reboot</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Git pull &amp; Reboot?</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Yes</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Failed to start update process.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Update process started. Device will reboot if updates are applied.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Set default</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Set to default?</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Remove MapboxKey</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Remove Mapbox key?</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Calibration Status</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>SHOW</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Reboot &amp; Disengage to Calibration</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>重启</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>重新校准</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>关机</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Git 拉取 &amp; 重启</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>执行 Git 拉取 &amp; 重启？</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>是</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>启动更新过程失败。</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>更新过程已启动。如果有更新，设备将重启。</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>恢复默认</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>恢复为默认设置？</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>移除 Mapbox Key</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>移除 Mapbox Key？</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>校准状态</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>显示</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
     <name>DrawCarrot</name>
     <message>
-        <source>ECO</source>
+        <source>经 济</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>SAFE</source>
+        <source>安 全</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>NORM</source>
+        <source>标 准</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>FAST</source>
+        <source>运 动</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>ERRM</source>
+        <source>错 误</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -874,15 +886,15 @@ This may take up to a minute.</source>
         <translation>Yazılım</translation>
     </message>
     <message>
-        <source>Developer</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Firehose</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Carrot</source>
+        <source>萝卜</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>开发</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
